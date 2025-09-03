@@ -1,0 +1,56 @@
+.btn {
+  width: 100px;
+  min-width: 80px;
+  min-height: 40px;
+  cursor: pointer;
+  border-radius: 8px;
+  background-color: #ccc;
+  font-size: 14px;
+  padding: 5px 8px;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.btn * {
+}
+
+.small {
+  width: 80px;
+  min-height: 30px;
+  font-size: 13px;
+}
+
+.medium {
+  width: 100px;
+  min-height: 40px;
+}
+
+.large {
+  width: 140px;
+  min-height: 60px;
+}
+
+.primary {
+  background-color: red;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.rounded {
+  border-radius: 999px;
+}
+
+.bordered {
+  border: 1px solid #000;
+}
+
+.disable {
+  opacity: 0.5;
+}
+
+.my-custom-class {
+  background-color: #333;
+}
